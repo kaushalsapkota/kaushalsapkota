@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋 I'm Kaushal Sapkota</h1>
+<h1 align="center">hi there 👋 I'm Kaushal Sapkota</h1>
 
 <h3 align="center">Community Services Student | Future Full Stack Developer | AI & Tech Enthusiast</h3>
 
