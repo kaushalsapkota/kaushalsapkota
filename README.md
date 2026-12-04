@@ -4,6 +4,10 @@ Community Services Student | Future Full Stack Developer | AI & Tech Enthusiast
 
 Auburn, Sydney · github.com/kaushalsapkota
 
+![Profile views](https://komarev.com/ghpvc/?username=kaushalsapkota&color=0e75b6&style=flat)
+![GitHub followers](https://img.shields.io/github/followers/kaushalsapkota?style=flat)
+![GitHub repos](https://img.shields.io/badge/repos-5-blue?style=flat)
+
 ---
 
 ## > ABOUT
@@ -36,9 +40,9 @@ Forked from davidbombal/red-python-scripts.
 
 ## > ACTIVITY
 
-![Kaushal's GitHub stats](https://github-readme-stats.vercel.app/api?username=kaushalsapkota&show_icons=true&theme=default&hide_border=true)
+**5** public repositories · **0** followers · **0** following · On GitHub since September 2021
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kaushalsapkota&layout=compact&theme=default&hide_border=true)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=kaushalsapkota&theme=default&hide_border=true)
 
 ---
 
