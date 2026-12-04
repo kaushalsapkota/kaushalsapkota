@@ -32,6 +32,12 @@
 
 ---
 
+## 🔨 What I'm Building Now
+
+- **TradingDesk** — a trading-related project I'm building ([kaushalsapkota/TradingDesk](https://github.com/kaushalsapkota/TradingDesk))
+
+---
+
 ## 🎯 Current Goals
 
 ✅ Build real-world projects  
@@ -39,6 +45,14 @@
 ✅ Improve problem-solving skills  
 ✅ Learn modern technologies  
 ✅ Contribute to open-source projects  
+
+---
+
+## 💭 Words That Stayed With Me
+
+> Zindagi mein ek dost aisa zaroor banana jo na tumhare ghar ka ho, na rishtedaar aur na hi bachpan ka. Bas duniya ke kisi kone mein ho, jisse tum bina dare apne dil ki har baat keh sako.
+>
+> Kyunke kabhi kabhi paas rehne wale hi sabse zyada takleef dete hain aur door rehne wale sirf samajhte hain. Aise dost bohat kam milte hain jinse mulaqatein kam hoti hain, magar sukoon bhari baatein zyada.
 
 ---
 
