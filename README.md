@@ -1,54 +1,58 @@
-<h1 align="center">Hi there 👋 I'm Kaushal Sapkota</h1>
+# Kaushal Sapkota
 
-<h3 align="center">Community Services Student | Future Full Stack Developer | AI & Tech Enthusiast</h3>
+Community Services Student | Future Full Stack Developer | AI & Tech Enthusiast
 
----
-
-## 🚀 About Me
-
-🎓 Community Services student based in Sydney, Australia  
-💻 Currently learning Full Stack Development and AI  
-🌱 Improving my coding, GitHub, and UI/UX skills  
-🎨 Interested in technology, web design, and creative digital projects  
-🚀 Passionate about building modern and useful web experiences  
+Auburn, Sydney · github.com/kaushalsapkota
 
 ---
 
-## 🛠️ Skills & Tools
+## > ABOUT
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,github,figma,vscode,react,nodejs" />
-</p>
+I'm a Community Services student based in Sydney, learning full stack development and AI.
 
----
+I'm improving my coding, GitHub, and UI/UX skills, and I'm interested in technology, web design, and creative digital projects. I like building modern, useful web experiences.
 
-## 📚 Currently Learning
+**Skills:** HTML, CSS, JavaScript, React, Node.js, Git, GitHub, Figma, VS Code
 
-- Full Stack Web Development
-- React JS
-- JavaScript
-- Git & GitHub
-- AI Tools and Modern Technologies
+**Currently learning:** Full Stack Web Development, React, JavaScript, Git & GitHub, AI tools and modern technologies
 
 ---
 
-## 🔨 What I'm Building Now
+## > PROJECTS
 
-- **TradingDesk** — a trading-related project I'm building ([kaushalsapkota/TradingDesk](https://github.com/kaushalsapkota/TradingDesk))
+**TradingDesk** — HTML
+A trading-related project I'm building.
+[kaushalsapkota/TradingDesk](https://github.com/kaushalsapkota/TradingDesk)
+
+**dev-learning-hub** — JavaScript
+A collection of simple, practical tech projects focused on building useful tools and solving real-world problems.
+[kaushalsapkota/dev-learning-hub](https://github.com/kaushalsapkota/dev-learning-hub)
+
+**red-python-scripts** — Python
+Forked from davidbombal/red-python-scripts.
+[kaushalsapkota/red-python-scripts](https://github.com/kaushalsapkota/red-python-scripts)
 
 ---
 
-## 🎯 Current Goals
+## > ACTIVITY
 
-✅ Build real-world projects  
-✅ Create a professional portfolio  
-✅ Improve problem-solving skills  
-✅ Learn modern technologies  
-✅ Contribute to open-source projects  
+![Kaushal's GitHub stats](https://github-readme-stats.vercel.app/api?username=kaushalsapkota&show_icons=true&theme=default&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kaushalsapkota&layout=compact&theme=default&hide_border=true)
 
 ---
 
-## 💭 Words That Stayed With Me
+## > GOALS
+
+- Build real-world projects
+- Create a professional portfolio
+- Improve problem-solving skills
+- Learn modern technologies
+- Contribute to open-source projects
+
+---
+
+## > WORDS THAT STAYED WITH ME
 
 > Zindagi mein ek dost aisa zaroor banana jo na tumhare ghar ka ho, na rishtedaar aur na hi bachpan ka. Bas duniya ke kisi kone mein ho, jisse tum bina dare apne dil ki har baat keh sako.
 >
@@ -56,16 +60,7 @@
 
 ---
 
-## 📫 Connect With Me
+## > CONTACT
 
-📧 Email: sapkotakaushal050@gmail.com
-
-<p align="left">
-<a href="https://github.com/kaushalsapkota">
-  <img src="https://skillicons.dev/icons?i=github" />
-</a>
-</p>
-
----
-
-⭐ Thanks for visiting my profile!
+Email: sapkotakaushal050@gmail.com
+GitHub: https://github.com/kaushalsapkota
